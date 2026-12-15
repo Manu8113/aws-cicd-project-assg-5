@@ -1,4 +1,3 @@
-
 version: 0.2
 
 phases:
@@ -16,4 +15,3 @@ artifacts:
   files:
     - '**/*'
   base-directory: output
-
